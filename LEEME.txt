@@ -1,0 +1,7 @@
+PRESUPUESTOS AGROVETERINARIA 8 DE DICIEMBRE
+1. Extraer ZIP y subir los 7 archivos directamente a un nuevo repositorio público de GitHub llamado presupuestos-8-diciembre.
+2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. Abrir el enlace publicado con Chrome, cargar por primera vez con internet y usar Instalar aplicación o Agregar a pantalla principal.
+4. Probar modo avión después de la carga inicial.
+5. Productos: precio unitario en Gs. Presupuesto: sin descuento; guardar, descargar PDF o compartir. El precio de cada renglón queda guardado en el historial.
+6. Respaldo: exportar JSON periódicamente. Importar reemplaza los datos locales. No hay sincronización automática. El repositorio es público; no subir respaldos ni datos de clientes a GitHub.
